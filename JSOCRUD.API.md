@@ -53,7 +53,7 @@ jsocrud
 </dt>
 <dd>
 <div class="description">
-<p>Get the value from an object at the specified path</p>
+<p>Get the value from the given object at the given path</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -134,8 +134,8 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>Attempt to insert the given value in the given object at the given path.
-If trying insert a value multiple layers down, the previous layers must already exist.</p>
+<p>Attempt to insert the given value into the given object at the given path.
+If attempting insert a deep value, all layers to that path must already exist in the object.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -262,7 +262,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>Updates a value in an object at the specified path</p>
+<p>Sets the given value in the given object at the given path</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
