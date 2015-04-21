@@ -2,11 +2,11 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Class: JSOCRUD](#class-jsocrud)
+- [Class: jsocrud](#class-jsocrud)
   - [
-JSOCRUD
+jsocrud
 ](#jsocrud)
-      - [new JSOCRUD()](#new-jsocrud)
+      - [new jsocrud()](#new-jsocrud)
     - [Methods](#methods)
       - [<static> get(object, path, defaultReturnValue) → {Object|Array|String|Boolean|Number}](#static-getobject-path-defaultreturnvalue-→-object|array|string|boolean|number)
       - [<static> insert(object, path, value) → {boolean}](#static-insertobject-path-value-→-boolean)
@@ -18,21 +18,21 @@ JSOCRUD
 
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Class: JSOCRUD</h1>
+<h1 class="page-title">Class: jsocrud</h1>
 <section>
 <header>
 <h2>
-JSOCRUD
+jsocrud
 </h2>
 </header>
 <article>
 <div class="container-overview">
 <dt>
-<h4 class="name" id="JSOCRUD"><span class="type-signature"></span>new JSOCRUD<span class="signature">()</span><span class="type-signature"></span></h4>
+<h4 class="name" id="jsocrud"><span class="type-signature"></span>new jsocrud<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>JSOCRUD</p>
+<p>jsocrud module</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
