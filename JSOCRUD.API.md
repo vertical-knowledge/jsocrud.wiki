@@ -9,10 +9,10 @@ jsocrud
       - [new jsocrud()](#new-jsocrud)
     - [Methods](#methods)
       - [<static> get(object, path, defaultReturnValue) → {Object|Array|String|Boolean|Number}](#static-getobject-path-defaultreturnvalue-→-object|array|string|boolean|number)
-      - [<static> insert(object, path, value) → {boolean}](#static-insertobject-path-value-→-boolean)
-      - [<static> remove(object, path)](#static-removeobject-path)
-      - [<static> set(object, path, value)](#static-setobject-path-value)
-      - [<static> validatePath(path) → {*}](#static-validatepathpath-→-)
+      - [<static> insert(object, path, value) → {Object}](#static-insertobject-path-value-→-object)
+      - [<static> remove(object, path) → {Object}](#static-removeobject-path-→-object)
+      - [<static> set(object, path, value) → {Object}](#static-setobject-path-value-→-object)
+      - [<static> validatePath(path) → {String}](#static-validatepathpath-→-string)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -82,7 +82,15 @@ jsocrud
 <tr>
 <td class="name"><code>defaultReturnValue</code></td>
 <td class="type">
-<span class="param-type">*</span>
+<span class="param-type">Object</span>
+|
+<span class="param-type">Array</span>
+|
+<span class="param-type">String</span>
+|
+<span class="param-type">Boolean</span>
+|
+<span class="param-type">Number</span>
 </td>
 <td class="description last"><p><em>Optional</em> default return value if this.get() retrieves
 undefined or an error occurs. User beware: if undefined is passed as this argument,
@@ -122,7 +130,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="insert"><span class="type-signature">&lt;static> </span>insert<span class="signature">(object, path, value)</span><span class="type-signature"> &rarr; {boolean}</span></h4>
+<h4 class="name" id="insert"><span class="type-signature">&lt;static> </span>insert<span class="signature">(object, path, value)</span><span class="type-signature"> &rarr; {Object}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -142,18 +150,29 @@ If trying insert a value multiple layers down, the previous layers must already 
 <tr>
 <td class="name"><code>object</code></td>
 <td class="type">
+<span class="param-type">Object</span>
 </td>
 <td class="description last"><p>Object in which to insert the value</p></td>
 </tr>
 <tr>
 <td class="name"><code>path</code></td>
 <td class="type">
+<span class="param-type">String</span>
 </td>
 <td class="description last"><p>Path in the object to set the value - Example: [&quot;foo&quot;][2].bar</p></td>
 </tr>
 <tr>
 <td class="name"><code>value</code></td>
 <td class="type">
+<span class="param-type">Object</span>
+|
+<span class="param-type">Array</span>
+|
+<span class="param-type">String</span>
+|
+<span class="param-type">Boolean</span>
+|
+<span class="param-type">Number</span>
 </td>
 <td class="description last"><p>Value to insert into the object</p></td>
 </tr>
@@ -171,19 +190,19 @@ If trying insert a value multiple layers down, the previous layers must already 
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>Returns true if successful, else false</p>
+<p>Object after insertion</p>
 </div>
 <dl>
 <dt>
 Type
 </dt>
 <dd>
-<span class="param-type">boolean</span>
+<span class="param-type">Object</span>
 </dd>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="remove"><span class="type-signature">&lt;static> </span>remove<span class="signature">(object, path)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="remove"><span class="type-signature">&lt;static> </span>remove<span class="signature">(object, path)</span><span class="type-signature"> &rarr; {Object}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -221,13 +240,25 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L102">lineno 102</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L104">lineno 104</a>
 </li>
 </ul></dd>
 </dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>Object after removal</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Object</span>
+</dd>
+</dl>
 </dd>
 <dt>
-<h4 class="name" id="set"><span class="type-signature">&lt;static> </span>set<span class="signature">(object, path, value)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="set"><span class="type-signature">&lt;static> </span>set<span class="signature">(object, path, value)</span><span class="type-signature"> &rarr; {Object}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -280,13 +311,25 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L86">lineno 86</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L87">lineno 87</a>
 </li>
 </ul></dd>
 </dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>Object after setting value</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Object</span>
+</dd>
+</dl>
 </dd>
 <dt>
-<h4 class="name" id="validatePath"><span class="type-signature">&lt;static> </span>validatePath<span class="signature">(path)</span><span class="type-signature"> &rarr; {*}</span></h4>
+<h4 class="name" id="validatePath"><span class="type-signature">&lt;static> </span>validatePath<span class="signature">(path)</span><span class="type-signature"> &rarr; {String}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -321,12 +364,15 @@ Type
 </ul></dd>
 </dl>
 <h5>Returns:</h5>
+<div class="param-desc">
+<p>Validated path string</p>
+</div>
 <dl>
 <dt>
 Type
 </dt>
 <dd>
-<span class="param-type">*</span>
+<span class="param-type">String</span>
 </dd>
 </dl>
 </dd>
