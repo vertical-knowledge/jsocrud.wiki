@@ -348,8 +348,9 @@ Type
 <tr>
 <td class="name"><code>path</code></td>
 <td class="type">
+<span class="param-type">String</span>
 </td>
-<td class="description last"><p>path Path in an object - Example: [&quot;foo&quot;][2].bar</p></td>
+<td class="description last"><p>Path in an object - Example: [&quot;foo&quot;][2].bar</p></td>
 </tr>
 </tbody>
 </table>
