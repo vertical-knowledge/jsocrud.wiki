@@ -6,7 +6,7 @@
   - [
 ](#)
     - [Methods](#methods)
-      - [<private> _splitPath(validatedPath) → {Array}](#private-_splitpathvalidatedpath-→-array)
+      - [<private> _parsePath(validatedPath) → {Array}](#private-_parsepathvalidatedpath-→-array)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -26,12 +26,12 @@
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="_splitPath"><span class="type-signature">&lt;private> </span>_splitPath<span class="signature">(validatedPath)</span><span class="type-signature"> &rarr; {Array}</span></h4>
+<h4 class="name" id="_parsePath"><span class="type-signature">&lt;private> </span>_parsePath<span class="signature">(validatedPath)</span><span class="type-signature"> &rarr; {Array}</span></h4>
 </dt>
 <dd>
 <div class="description">
 <p><em>This function is not included in exports</em>
-Split a validated path into components</p>
+Parse a validated path into components</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -58,7 +58,7 @@ Split a validated path into components</p>
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L135">lineno 135</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L134">lineno 134</a>
 </li>
 </ul></dd>
 </dl>

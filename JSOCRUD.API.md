@@ -240,7 +240,7 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L112">lineno 112</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L111">lineno 111</a>
 </li>
 </ul></dd>
 </dl>
@@ -311,7 +311,7 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L90">lineno 90</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L89">lineno 89</a>
 </li>
 </ul></dd>
 </dl>
