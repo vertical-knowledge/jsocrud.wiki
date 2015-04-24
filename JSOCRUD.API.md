@@ -104,7 +104,7 @@ this function will act as if no default return value was set.</p></td>
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L63">lineno 63</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L61">lineno 61</a>
 </li>
 </ul></dd>
 </dl>
@@ -184,7 +184,7 @@ If attempting insert a deep value, all layers to that path must already exist in
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L40">lineno 40</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L38">lineno 38</a>
 </li>
 </ul></dd>
 </dl>
@@ -240,7 +240,7 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L104">lineno 104</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L112">lineno 112</a>
 </li>
 </ul></dd>
 </dl>
@@ -311,7 +311,7 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L87">lineno 87</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L90">lineno 90</a>
 </li>
 </ul></dd>
 </dl>
