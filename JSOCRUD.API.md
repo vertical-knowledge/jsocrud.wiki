@@ -76,7 +76,7 @@ jsocrud
 <td class="type">
 <span class="param-type">String</span>
 </td>
-<td class="description last"><p>Path in the object where the desired data exists - Example: [&quot;foo&quot;][2].bar</p></td>
+<td class="description last"><p>Path in the object where the desired data exists (e.g. [&quot;foo&quot;][2].bar)</p></td>
 </tr>
 <tr>
 <td class="name"><code>defaultReturnValue</code></td>
@@ -229,7 +229,7 @@ Type
 <td class="type">
 <span class="param-type">String</span>
 </td>
-<td class="description last"><p>Path in the object to delete - Example: [&quot;foo&quot;][2].bar</p></td>
+<td class="description last"><p>Path in the object to delete (e.g. [&quot;foo&quot;][2].bar)</p></td>
 </tr>
 </tbody>
 </table>
@@ -285,7 +285,7 @@ Type
 <td class="type">
 <span class="param-type">String</span>
 </td>
-<td class="description last"><p>Path in the object to set the value - Example: [&quot;foo&quot;][2].bar</p></td>
+<td class="description last"><p>Path in the object to set the value (e.g. [&quot;foo&quot;][2].bar)</p></td>
 </tr>
 <tr>
 <td class="name"><code>value</code></td>

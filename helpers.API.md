@@ -70,7 +70,7 @@ helpers
 <td class="type">
 <span class="param-type">String</span>
 </td>
-<td class="description last"><p>Path - Example: foo[2].bar</p></td>
+<td class="description last"><p>Path (e.g. foo[2].bar)</p></td>
 </tr>
 </tbody>
 </table>
