@@ -132,6 +132,9 @@ double-quotes now escaped</p>
 </ul></dd>
 </dl>
 <h5>Returns:</h5>
+<div class="param-desc">
+<p>Formatted first path part (in bracket notation)</p>
+</div>
 <dl>
 <dt>
 Type
