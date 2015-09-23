@@ -3,7 +3,6 @@
 #### API
 
 - [[ValidatedPath|ValidatedPath.API]]
-- [[global|global.API]]
 - [[helpers|helpers.API]]
 - [[jsocrud|jsocrud.API]]
 
