@@ -10,10 +10,8 @@ jsocrud
     - [Methods](#methods)
       - [<static> get(object, path, defaultReturnValue) → {Object|Array|String|Boolean|Number}](#static-getobject-path-defaultreturnvalue-→-object|array|string|boolean|number)
       - [<static> insert(object, path, value) → {Object}](#static-insertobject-path-value-→-object)
-      - [<static> parsePath(validatedPath) → {Array}](#static-parsepathvalidatedpath-→-array)
       - [<static> remove(object, path) → {Object}](#static-removeobject-path-→-object)
       - [<static> set(object, path, value) → {Object}](#static-setobject-path-value-→-object)
-      - [<static> validatePath(path) → {String}](#static-validatepathpath-→-string)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -39,9 +37,9 @@ jsocrud
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L7">lineno 7</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js#L7">lineno 7</a>
 </li>
 </ul></dd>
 </dl>
@@ -103,9 +101,9 @@ this function will act as if no default return value was set.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L89">lineno 89</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js#L39">lineno 39</a>
 </li>
 </ul></dd>
 </dl>
@@ -183,9 +181,9 @@ If attempting insert a deep value, all layers to that path must already exist in
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L66">lineno 66</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js#L17">lineno 17</a>
 </li>
 </ul></dd>
 </dl>
@@ -199,55 +197,6 @@ Type
 </dt>
 <dd>
 <span class="param-type">Object</span>
-</dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="parsePath"><span class="type-signature">&lt;static> </span>parsePath<span class="signature">(validatedPath)</span><span class="type-signature"> &rarr; {Array}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Parse a validated path into components</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>validatedPath</code></td>
-<td class="type">
-<span class="param-type">String</span>
-</td>
-<td class="description last"><p>Validated path - Example: [&quot;foo&quot;][2].bar</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
-<span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L35">lineno 35</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<div class="param-desc">
-<p>Path components</p>
-</div>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">Array</span>
 </dd>
 </dl>
 </dd>
@@ -288,9 +237,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L139">lineno 139</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js#L89">lineno 89</a>
 </li>
 </ul></dd>
 </dl>
@@ -359,9 +308,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js">jsocrud.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L117">lineno 117</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/jsocrud.js#L67">lineno 67</a>
 </li>
 </ul></dd>
 </dl>
@@ -375,55 +324,6 @@ Type
 </dt>
 <dd>
 <span class="param-type">Object</span>
-</dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="validatePath"><span class="type-signature">&lt;static> </span>validatePath<span class="signature">(path)</span><span class="type-signature"> &rarr; {String}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Validates the given path. Adds a leading &quot;.&quot; if necessary.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>path</code></td>
-<td class="type">
-<span class="param-type">String</span>
-</td>
-<td class="description last"><p>Path in an object - Example: [&quot;foo&quot;][2].bar</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js">jsocrud.js</a>
-<span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/master/jsocrud.js#L14">lineno 14</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<div class="param-desc">
-<p>Validated path string</p>
-</div>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">String</span>
 </dd>
 </dl>
 </dd>
