@@ -80,11 +80,15 @@ helpers
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js">helpers.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js#L70">lineno 70</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js#L71">lineno 71</a>
 </li>
 </ul></dd>
 </dl>
 <h5>Returns:</h5>
+<div class="param-desc">
+<p>ValidatedPath containing the correct path, firstPathPart
+and pathRemainder</p>
+</div>
 <dl>
 <dt>
 Type
@@ -191,6 +195,9 @@ mindful of cases where that will bite you in the ass (e.g. &quot;\\&quot; charac
 </ul></dd>
 </dl>
 <h5>Returns:</h5>
+<div class="param-desc">
+<p>True if the character is escaped else False</p>
+</div>
 <dl>
 <dt>
 Type
@@ -232,7 +239,7 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js">helpers.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js#L150">lineno 150</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js#L151">lineno 151</a>
 </li>
 </ul></dd>
 </dl>
@@ -281,7 +288,7 @@ Type
 <li>
 <a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js">helpers.js</a>
 <span>, </span>
-<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js#L121">lineno 121</a>
+<a href="https://github.com/vertical-knowledge/jsocrud/blob/v1.2/helpers.js#L122">lineno 122</a>
 </li>
 </ul></dd>
 </dl>
