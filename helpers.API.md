@@ -261,7 +261,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>Validates the given path and converts the first path part if necessary</p>
+<p>Validates the given path and converts the first path part to bracket notation if necessary</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
